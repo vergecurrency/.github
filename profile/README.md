@@ -1,74 +1,90 @@
-<!-- Verge Currency organization profile. Branding assets are served from this repository. -->
-<p align="center"><img src="assets/header.svg" alt="Verge Currency. Independent by nature. XVG, community built since 2014." width="100%"></p>
+<!-- Banner, buttons, and table labels are from the Verge Core README. -->
+<h1><img src="assets/readme-hero.webp" alt="Verge Core · XVG full node and wallet" width="100%"></h1>
 
-<p align="center"><strong>The open-source home of Verge Currency (XVG).</strong><br>
-Explore the full node, wallets, block explorer, and libraries behind the Verge network.</p>
+**Verge Currency (XVG)** is an open-source blockchain and wallet ecosystem. Verge Core brings together native post-quantum payments, hybrid proof of stake, and encrypted messaging.
 
-<p align="center">
-  <a href="https://vergecurrency.com"><img src="assets/link-website.svg" alt="Official website" width="92" height="36"></a>
-  <a href="https://github.com/vergecurrency/verge/releases/latest"><img src="assets/link-download.svg" alt="Download the Verge Core wallet" width="110" height="36"></a>
-  <a href="https://mempool.vergecurrency.com"><img src="assets/link-explorer.svg" alt="Open the Verge block explorer" width="98" height="36"></a>
+<p>
+  <a href="https://github.com/vergecurrency/verge/releases/latest"><img src="assets/readme-download.png" alt="Download Verge Core" width="124" height="40"></a>
+  <a href="https://vergecurrency.com"><img src="assets/readme-website.png" alt="Official website" width="112" height="40"></a>
+  <a href="https://mempool.vergecurrency.com"><img src="assets/readme-explorer.png" alt="Mainnet block explorer" width="157" height="40"></a>
 </p>
 
-<p align="center">
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#development-libraries">Libraries</a> &nbsp;·&nbsp;
-  <a href="#project-activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#build-with-verge">Contribute</a>
-</p>
+[![Verge Core master branch][badge-branch]](https://github.com/vergecurrency/verge/tree/master)
+[![Verge Core master CI status][badge-ci]](https://github.com/vergecurrency/verge/actions/workflows/check-commit.yml?query=branch%3Amaster)
+[![Verge Core MIT license][badge-license]](https://github.com/vergecurrency/verge/blob/master/LICENSE)
+[![Verge Core release downloads][badge-downloads]](https://github.com/vergecurrency/verge/releases)
 
-## Featured projects
+[Network and protocol](#network-and-protocol) · [Projects](#projects) · [Development libraries](#development-libraries) · [Project activity](#project-activity) · [Community](#community-and-contributions)
 
-| Project | What it does |
-| :--- | :--- |
-| [**Verge Core**](https://github.com/vergecurrency/verge)<br><img src="assets/tag-protocol.svg" alt="Protocol" height="22"> | The reference full node and desktop wallet. Validate the chain, connect to peers, and interact with the network via CLI or RPC. |
-| [**Verge XVR**](https://github.com/vergecurrency/vergexvr)<br><img src="assets/tag-wallet.svg" alt="Wallet" height="22"> | XVG wallet for Android and Meta Horizon OS. |
-| [**Verge iOS**](https://github.com/vergecurrency/vIOS)<br><img src="assets/tag-wallet.svg" alt="Wallet" height="22"> | Native Verge wallet for iPhone and iPad. |
-| [**VergeSlim**](https://github.com/vergecurrency/VergeSlim)<br><img src="assets/tag-wallet.svg" alt="Wallet" height="22"> | Lightweight desktop wallet built with Vue and Electron that connects to an ElectrumX backend. |
-| [**ElectrumX**](https://github.com/vergecurrency/electrumx)<br><img src="assets/tag-network.svg" alt="Network" height="22"> | Indexes Verge transaction history and serves wallets over the Electrum protocol. |
-| [**Verge Mempool**](https://github.com/vergecurrency/verge-mempool)<br><img src="assets/tag-network.svg" alt="Network" height="22"> | Block explorer and Rust Electrum server. Browse blocks and transactions on the [live explorer](https://mempool.vergecurrency.com). |
-| [**Verge website**](https://github.com/vergecurrency/vergecurrency.com)<br><img src="assets/tag-web.svg" alt="Website" height="22"> | Official website source. Includes wallet downloads, guides, protocol specs, and developer docs. |
-| [**XVG Tokens**](https://github.com/vergecurrency/xvgtokens.com)<br><img src="assets/tag-web.svg" alt="Website" height="22"> | Source for the [multichain XVG Tokens website](https://xvgtokens.com). |
+---
+
+## Network and protocol
+
+On mainnet, Verge Core schedules native post-quantum payments and stake bonding at block **9,759,120**, followed by the transition from proof of work to proof of stake at block **9,780,000**. Follow the [latest release notes](https://github.com/vergecurrency/verge/releases/latest) for upgrade guidance and the [mainnet explorer](https://mempool.vergecurrency.com) for the current block height.
+
+| <img src="assets/readme-tables/layer.png" alt="Layer" width="64" height="26"> | Verge Core support |
+| :-- | :-- |
+| [**Post-quantum payments**](https://github.com/vergecurrency/verge#post-quantum-payments) | Receive XVG at native PQ addresses, move legacy balances to PQ, and use native PQ multisig. |
+| [**StealthPQ**](https://github.com/vergecurrency/verge/blob/master/doc/pq-stealth-addresses.md) | Share a reusable receiving code that lets each sender pay to a fresh PQ address. |
+| [**Hybrid proof of stake**](https://github.com/vergecurrency/verge#hybrid-proof-of-stake) | Bond XVG to participate in block production and checkpoint voting. Follow [testnet status](https://testnet.verge-blockchain.info) or read the [consensus specification](https://github.com/vergecurrency/verge/blob/master/doc/PQPoS-Consensus.md). |
+| [**Encrypted messaging**](https://github.com/vergecurrency/verge#pq-secure-messaging) | Exchange encrypted messages with authenticated contacts using PQ chatkeys. |
+
+See the [post-quantum test coverage](https://github.com/vergecurrency/verge#post-quantum-test-coverage) and [workflow runs](https://github.com/vergecurrency/verge/actions/workflows/pq-tests.yml) for automated checks across payments, wallets, staking, networking, and messaging.
+
+## Projects
+
+### Wallets
+
+| <img src="assets/readme-tables/program.png" alt="Program" width="81" height="26"> | What it does |
+| :-- | :-- |
+| [**Verge Core**](https://github.com/vergecurrency/verge) | Reference full node and desktop wallet for payments, staking, and encrypted messaging. Includes the `verged` daemon and `verge-cli`. [Releases](https://github.com/vergecurrency/verge/releases) · [RPC reference](https://github.com/vergecurrency/verge/blob/master/RPC.md) |
+| [**Verge XVR**](https://github.com/vergecurrency/vergexvr) | Wallet for Android and Meta Horizon OS. Supports legacy, PQ, and StealthPQ payments where enabled, with mainnet and testnet profiles. [Releases](https://github.com/vergecurrency/vergexvr/releases) |
+| [**Verge iOS**](https://github.com/vergecurrency/vIOS) | Native wallet for iPhone and iPad. [App Store](https://apps.apple.com/us/app/verge-wallet/id6755309881) |
+| [**VergeSlim**](https://github.com/vergecurrency/VergeSlim) | Lightweight desktop wallet for Windows, macOS, and Linux with integrated Tor. [Releases](https://github.com/vergecurrency/VergeSlim/releases) |
+
+### Infrastructure and websites
+
+| <img src="assets/readme-tables/resource.png" alt="Resource" width="90" height="26"> | What it does |
+| :-- | :-- |
+| [**Verge Mempool**](https://github.com/vergecurrency/verge-mempool) | Block explorer and Rust Electrum server. [Live explorer](https://mempool.vergecurrency.com) |
+| [**ElectrumX**](https://github.com/vergecurrency/electrumx) | Indexes Verge transaction history for lightweight wallets, including support for PQ wallets. |
+| [**Docker Verge Daemon**](https://github.com/vergecurrency/Docker-Verge-Daemon) | Container tooling for self-hosting a headless node. See also the [Docker tooling in Verge Core](https://github.com/vergecurrency/verge/tree/master/contrib/docker). |
+| [**Verge website**](https://github.com/vergecurrency/vergecurrency.com) | Source for the [official site](https://vergecurrency.com), wallet downloads, protocol documentation, and developer guides. |
+| [**XVG Tokens**](https://github.com/vergecurrency/XVGTokens.com) | Source for the [multichain XVG Tokens site](https://xvgtokens.com). |
 
 ## Development libraries
 
-Build and validate transactions offline, connect an application to Verge Core over RPC, or run the daemon in a container.
+| <img src="assets/readme-tables/library.png" alt="Library" width="81" height="26"> | Use |
+| :-- | :-- |
+| [`bitcore-lib-xvg`](https://github.com/vergecurrency/bitcore-lib-xvg) · [npm](https://www.npmjs.com/package/bitcore-lib-xvg) | Derive keys, work with Verge addresses, and build transactions offline in JavaScript. Supports legacy addresses, native PQ addresses, and StealthPQ. |
+| [`@vergecurrency/nodejs-verge`](https://github.com/vergecurrency/nodejs-verge) · [npm](https://www.npmjs.com/package/@vergecurrency/nodejs-verge) | Verge Core RPC client for JavaScript and TypeScript. |
+| [`verge-python3`](https://github.com/vergecurrency/verge-python3) | Verge Core RPC client for Python. |
+| [`php-verge`](https://github.com/vergecurrency/php-verge) | Verge Core RPC client for PHP. |
+| [`verge-ruby-client`](https://github.com/vergecurrency/verge-ruby-client) | Verge Core RPC client for Ruby. |
 
-| Repository | Use it to |
-| :--- | :--- |
-| [**bitcore-lib-xvg**](https://github.com/vergecurrency/bitcore-lib-xvg)<br>`JavaScript` | Create and validate Verge addresses, derive keys, and build transactions offline. [npm package](https://www.npmjs.com/package/bitcore-lib-xvg) · [Developer example](https://vergecurrency.com/developers/#bitcore-lib-xvg) |
-| [**nodejs-verge**](https://github.com/vergecurrency/nodejs-verge)<br>`TypeScript` | Call Verge Core RPC from Node.js with TypeScript types. [npm package](https://www.npmjs.com/package/@vergecurrency/nodejs-verge) |
-| [**verge-python3**](https://github.com/vergecurrency/verge-python3)<br>`Python` | Use the `vergerpc` module to query a node and automate tasks in Python. |
-| [**verge-ruby-client**](https://github.com/vergecurrency/verge-ruby-client)<br>`Ruby` | Call Verge Core RPC through Ruby methods such as `get_blockchain_info`. |
-| [**Docker Verge Daemon**](https://github.com/vergecurrency/Docker-Verge-Daemon)<br>`Docker` | Deploy `verged` in a container for local development or self-hosting. |
-
-<details>
-<summary><strong>Install bitcore-lib-xvg</strong></summary>
-
-```sh
-npm install bitcore-lib-xvg
-```
-
-Use Node.js 22.12 or newer. The [developer quickstart](https://vergecurrency.com/developers/#bitcore-lib-xvg) includes an address example you can run without a local node.
-
-</details>
+Install `bitcore-lib-xvg` with `npm install bitcore-lib-xvg` on Node.js 22.12 or later. The [developer portal](https://vergecurrency.com/developers/) has testnet node setup, [an offline address example](https://vergecurrency.com/developers/#bitcore-lib-xvg), and RPC examples for each language.
 
 ## Project activity
 
-<p align="center"><img src="assets/core-stats.svg" alt="Verge Core GitHub statistics for stars, forks, watchers, and total release downloads" width="100%"></p>
+<p><img src="assets/core-stats.svg" alt="Verge Core stars, forks, watchers, and total release downloads" width="100%"></p>
 
 [Stars](https://github.com/vergecurrency/verge/stargazers) · [Forks](https://github.com/vergecurrency/verge/forks) · [Contributors](https://github.com/vergecurrency/verge/graphs/contributors) · [Wallet releases](https://github.com/vergecurrency/verge/releases) · [CI builds](https://github.com/vergecurrency/verge/actions)
 
-## Build with Verge
+## Community and contributions
 
-- **Build an integration.** Follow the [developer quickstart](https://vergecurrency.com/developers/) to run a testnet node and make your first RPC call.
-- **Contribute code or docs.** Browse [all Verge repositories](https://github.com/orgs/vergecurrency/repositories), then open an issue or pull request in the relevant project.
-- **Meet the community.** Find ways to [get involved](https://vergecurrency.com/community/get-involved/) or join the conversation below.
+Read the [Core contribution guide](https://github.com/vergecurrency/verge/blob/master/CONTRIBUTING.md), browse [all Verge repositories](https://github.com/orgs/vergecurrency/repositories), or find ways to [get involved](https://vergecurrency.com/community/get-involved/).
 
-<p align="center">
+<p>
   <a href="https://x.com/vergecurrency"><img src="assets/link-x.svg" alt="Follow Verge on X" width="88" height="36"></a>
   <a href="https://discord.gg/vergecurrency"><img src="assets/link-discord.svg" alt="Join Verge on Discord" width="100" height="36"></a>
   <a href="https://t.me/officialxvg"><img src="assets/link-telegram.svg" alt="Join Verge on Telegram" width="108" height="36"></a>
 </p>
 
-<p align="center"><img src="assets/footer.svg" alt="Verge Currency. Independent and open source." width="100%"></p>
+---
+
+Open source since 2014 · [Verge Currency](https://vergecurrency.com) · [Explore the ecosystem](https://github.com/orgs/vergecurrency/repositories)
+
+[badge-branch]: https://img.shields.io/badge/branch-master-363E48?style=flat-square&labelColor=171A1F
+[badge-ci]: https://github.com/vergecurrency/verge/actions/workflows/check-commit.yml/badge.svg?branch=master
+[badge-license]: https://img.shields.io/badge/license-MIT-236569?style=flat-square&labelColor=171A1F
+[badge-downloads]: https://img.shields.io/github/downloads/vergecurrency/verge/total?style=flat-square&labelColor=171A1F&color=854568&label=downloads
