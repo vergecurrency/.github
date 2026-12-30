@@ -14,7 +14,7 @@
 [![Verge Core MIT license][badge-license]](https://github.com/vergecurrency/verge/blob/master/LICENSE)
 [![Verge Core release downloads][badge-downloads]](https://github.com/vergecurrency/verge/releases)
 
-[Network and protocol](#network-and-protocol) · [Projects](#projects) · [Development libraries](#development-libraries) · [Project activity](#project-activity) · [Community](#community-and-contributions)
+[Network and protocol](#network-and-protocol) · [Projects](#projects) · [Testnet](#testnet) · [Development libraries](#development-libraries) · [Project activity](#project-activity) · [Community](#community-and-contributions)
 
 ---
 
@@ -26,7 +26,7 @@ On mainnet, Verge Core schedules native post-quantum payments and stake bonding 
 | :-- | :-- |
 | [**Post-quantum payments**](https://github.com/vergecurrency/verge#post-quantum-payments) | Receive XVG at native PQ addresses, move legacy balances to PQ, and use native PQ multisig. |
 | [**StealthPQ**](https://github.com/vergecurrency/verge/blob/master/doc/pq-stealth-addresses.md) | Share a reusable receiving code that lets each sender pay to a fresh PQ address. |
-| [**Hybrid proof of stake**](https://github.com/vergecurrency/verge#hybrid-proof-of-stake) | Bond XVG to participate in block production and checkpoint voting. Follow [testnet status](https://testnet.verge-blockchain.info) or read the [consensus specification](https://github.com/vergecurrency/verge/blob/master/doc/PQPoS-Consensus.md). |
+| [**Hybrid proof of stake**](https://github.com/vergecurrency/verge#hybrid-proof-of-stake) | Bond XVG to participate in block production and checkpoint voting. Explore the [public testnet](#testnet) or read the [consensus specification](https://github.com/vergecurrency/verge/blob/master/doc/PQPoS-Consensus.md). |
 | [**Encrypted messaging**](https://github.com/vergecurrency/verge#pq-secure-messaging) | Exchange encrypted messages with authenticated contacts using PQ chatkeys. |
 
 See the [post-quantum test coverage](https://github.com/vergecurrency/verge#post-quantum-test-coverage) and [workflow runs](https://github.com/vergecurrency/verge/actions/workflows/pq-tests.yml) for automated checks across payments, wallets, staking, networking, and messaging.
@@ -51,6 +51,30 @@ See the [post-quantum test coverage](https://github.com/vergecurrency/verge#post
 | [**Docker Verge Daemon**](https://github.com/vergecurrency/Docker-Verge-Daemon) | Container tooling for self-hosting a headless node. See also the [Docker tooling in Verge Core](https://github.com/vergecurrency/verge/tree/master/contrib/docker). |
 | [**Verge website**](https://github.com/vergecurrency/vergecurrency.com) | Source for the [official site](https://vergecurrency.com), wallet downloads, protocol documentation, and developer guides. |
 | [**XVG Tokens**](https://github.com/vergecurrency/XVGTokens.com) | Source for the [multichain XVG Tokens site](https://xvgtokens.com). |
+
+## Testnet
+
+Try wallet payments and integrations on Verge’s public testnet. Test XVG is free and has no monetary value.
+
+| <img src="assets/readme-tables/resource.png" alt="Resource" width="90" height="26"> | How to use it |
+| :-- | :-- |
+| [**Mempool explorer**](https://testnet.vergecurrency.com) | Browse testnet blocks and check transaction confirmations. |
+| **ElectrumX** | Set your Electrum client to Verge testnet and connect to `testnet.electrum-verge.cloud` on TLS port `51002`. [More connection options](https://vergecurrency.com/developers/#electrumx) |
+| [**Testnet faucet**](https://faucet.vergecurrency.com) | Enter a public testnet receiving address to request free test XVG. |
+
+### Verge XVR on Android
+
+In [Verge XVR](https://github.com/vergecurrency/vergexvr), open **Settings** and turn on **Use testnet**. The app restarts with a separate testnet wallet. Open **Receive** to copy an address for the faucet.
+
+### Verge Core
+
+Download [Verge Core](https://github.com/vergecurrency/verge/releases/latest) and launch the desktop wallet with `verge-qt -testnet`. For a headless node, run `verged -testnet` in one terminal and check the network and sync status in another.
+
+```sh
+verge-cli -testnet getblockchaininfo
+```
+
+Check that `chain` is `test`. When `initialblockdownload` is `false`, the node has finished its initial sync.
 
 ## Development libraries
 
