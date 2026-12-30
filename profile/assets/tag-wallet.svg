@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="22" viewBox="0 0 64 22" role="img" aria-label="Wallet">
+  <rect x=".5" y=".5" width="63" height="21" rx="5" fill="#171a1f" stroke="#ef95ce" stroke-opacity=".35"/>
+  <circle cx="9" cy="11" r="2" fill="#ef95ce"/>
+  <text x="16" y="11" fill="#ef95ce" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="11.5">Wallet</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="22" viewBox="0 0 76 22" role="img" aria-label="Network">
+  <rect x=".5" y=".5" width="75" height="21" rx="5" fill="#171a1f" stroke="#c8ed9b" stroke-opacity=".35"/>
+  <circle cx="9" cy="11" r="2" fill="#c8ed9b"/>
+  <text x="16" y="11" fill="#c8ed9b" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="11.5">Network</text>
+</svg>

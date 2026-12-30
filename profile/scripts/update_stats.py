@@ -37,17 +37,50 @@ for page in range(1, 21):
     if len(releases) < 100:
         break
 values.append(compact(downloads))
-colors = ['#05D9E8', '#FF2A6D', '#9D4EDD', '#FF9E00']
-labels = ['CORE STARS', 'FORKS', 'WATCHERS', 'TOTAL DOWNLOADS']
-parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 188" width="1120" height="188" role="img" aria-label="Verge Core live repository statistics">',
-         '<rect x="0" y="0" width="1120" height="188" rx="16" fill="#0D0221"/>',
-         '<rect x="1" y="1" width="1118" height="186" rx="15" fill="none" stroke="#5F367A"/>']
-for i, (label, value, color) in enumerate(zip(labels, values, colors)):
-    x = 24 + i * 276
-    parts.extend([f'<rect x="{x}" y="22" width="250" height="142" rx="11" fill="#170B36" stroke="{color}" stroke-opacity=".55"/>',
-                  f'<rect x="{x+17}" y="38" width="7" height="7" rx="3.5" fill="{color}"/>',
-                  f'<text x="{x+33}" y="48" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="{color}">{escape(label)}</text>',
-                  f'<text x="{x+18}" y="122" font-family="Arial,sans-serif" font-size="41" font-weight="800" fill="#F5F3FF">{escape(str(value))}</text>'])
+# Match the charcoal surfaces and accent colors of vergecurrency.com.
+metrics = [
+    ('Core stars', '#57e2e5'),
+    ('Forks', '#ef95ce'),
+    ('Watchers', '#c8ed9b'),
+    ('Release downloads', '#f5c979'),
+]
+
+parts = [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" '
+    'viewBox="0 0 960 236" role="img" aria-labelledby="title">',
+    '  <title id="title">Verge Core GitHub statistics</title>',
+    '  <defs>',
+    '    <linearGradient id="surface" x2="0" y2="1">',
+    '      <stop stop-color="#1d2228"/>',
+    '      <stop offset="1" stop-color="#171a1f"/>',
+    '    </linearGradient>',
+    '  </defs>',
+    '  <style>',
+    '    @media (max-width: 500px) {',
+    '      .label { font-size: 31px; }',
+    '      .value { font-size: 51px; }',
+    '    }',
+    '  </style>',
+    '  <rect x=".5" y=".5" width="959" height="235" rx="12" fill="#101215" stroke="#363e48"/>',
+]
+
+for index, ((label, color), value) in enumerate(zip(metrics, values)):
+    x = 16 + (index % 2) * 472
+    y = 16 + (index // 2) * 110
+    parts.extend([
+        f'  <g transform="translate({x} {y})">',
+        f'    <rect x=".5" y=".5" width="455" height="93" rx="8" '
+        f'fill="url(#surface)" stroke="{color}" stroke-opacity=".48"/>',
+        f'    <circle cx="24" cy="25" r="4" fill="{color}"/>',
+        f'    <text class="label" x="39" y="32" fill="{color}" '
+        'font-family="JetBrains Mono, ui-monospace, Consolas, monospace" '
+        f'font-size="23">{escape(label)}</text>',
+        '    <text class="value" x="18" y="77" fill="#edf1f5" '
+        'font-family="Space Grotesk, Segoe UI, Arial, sans-serif" '
+        f'font-size="45" font-weight="650">{escape(value)}</text>',
+        '  </g>',
+    ])
+
 parts.append('</svg>')
-(ROOT / 'assets' / 'core-stats.svg').write_text(''.join(parts) + '\n', encoding='utf-8')
-print('Updated Verge Core stats:', dict(zip(labels, values)))
+(ROOT / 'assets' / 'core-stats.svg').write_text('\n'.join(parts) + '\n', encoding='utf-8')
+print('Updated Verge Core stats:', dict(zip((label for label, _ in metrics), values)))
