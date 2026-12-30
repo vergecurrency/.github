@@ -60,6 +60,10 @@ parts = [
     '      .label { font-size: 31px; }',
     '      .value { font-size: 51px; }',
     '    }',
+    '    @media (prefers-reduced-motion: no-preference) {',
+    '      .metric-outline { animation: reveal-outline 2s ease-out both; }',
+    '      @keyframes reveal-outline { from { stroke-opacity: .14; } }',
+    '    }',
     '  </style>',
     '  <rect x=".5" y=".5" width="959" height="235" rx="12" fill="#101215" stroke="#363e48"/>',
 ]
@@ -69,7 +73,7 @@ for index, ((label, color), value) in enumerate(zip(metrics, values)):
     y = 16 + (index // 2) * 110
     parts.extend([
         f'  <g transform="translate({x} {y})">',
-        f'    <rect x=".5" y=".5" width="455" height="93" rx="8" '
+        f'    <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" '
         f'fill="url(#surface)" stroke="{color}" stroke-opacity=".48"/>',
         f'    <circle cx="24" cy="25" r="4" fill="{color}"/>',
         f'    <text class="label" x="39" y="32" fill="{color}" '

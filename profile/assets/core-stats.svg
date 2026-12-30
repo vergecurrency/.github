@@ -11,28 +11,32 @@
       .label { font-size: 31px; }
       .value { font-size: 51px; }
     }
+    @media (prefers-reduced-motion: no-preference) {
+      .metric-outline { animation: reveal-outline 2s ease-out both; }
+      @keyframes reveal-outline { from { stroke-opacity: .14; } }
+    }
   </style>
   <rect x=".5" y=".5" width="959" height="235" rx="12" fill="#101215" stroke="#363e48"/>
   <g transform="translate(16 16)">
-    <rect x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#57e2e5" stroke-opacity=".48"/>
+    <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#57e2e5" stroke-opacity=".48"/>
     <circle cx="24" cy="25" r="4" fill="#57e2e5"/>
     <text class="label" x="39" y="32" fill="#57e2e5" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="23">Core stars</text>
     <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">1,555</text>
   </g>
   <g transform="translate(488 16)">
-    <rect x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#ef95ce" stroke-opacity=".48"/>
+    <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#ef95ce" stroke-opacity=".48"/>
     <circle cx="24" cy="25" r="4" fill="#ef95ce"/>
     <text class="label" x="39" y="32" fill="#ef95ce" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="23">Forks</text>
     <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">384</text>
   </g>
   <g transform="translate(16 126)">
-    <rect x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#c8ed9b" stroke-opacity=".48"/>
+    <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#c8ed9b" stroke-opacity=".48"/>
     <circle cx="24" cy="25" r="4" fill="#c8ed9b"/>
     <text class="label" x="39" y="32" fill="#c8ed9b" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="23">Watchers</text>
     <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">247</text>
   </g>
   <g transform="translate(488 126)">
-    <rect x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#f5c979" stroke-opacity=".48"/>
+    <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#f5c979" stroke-opacity=".48"/>
     <circle cx="24" cy="25" r="4" fill="#f5c979"/>
     <text class="label" x="39" y="32" fill="#f5c979" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="23">Release downloads</text>
     <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">648.3k</text>
