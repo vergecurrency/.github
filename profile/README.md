@@ -68,7 +68,7 @@ In [Verge XVR](https://github.com/vergecurrency/vergexvr), open **Settings** and
 
 ### Verge Core
 
-Download [Verge Core](https://github.com/vergecurrency/verge/releases/latest) and launch the desktop wallet with `verge-qt -testnet`. For a headless node, run `verged -testnet` in one terminal and check the network and sync status in another.
+Download [Verge Core](https://github.com/vergecurrency/verge/releases/latest) and launch the desktop wallet with `verge-qt -testnet`. For a headless node, run `verged -testnet` in one terminal and check the network and sync status in another, or add the `--daemon` flag to have it run as a daemon process in the background.
 
 ```sh
 verge-cli -testnet getblockchaininfo
