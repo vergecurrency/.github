@@ -1,5 +1,5 @@
-<!-- Banner, buttons, and table labels are from the Verge Core README. -->
-<h1><img src="assets/readme-hero.webp" alt="Verge Core · XVG full node and wallet" width="100%"></h1>
+<!-- Banner uses the Verge website artwork. Buttons and table labels are from the Verge Core README. -->
+<h1><img src="assets/readme-hero.webp" alt="Verge Currency · XVG" width="100%"></h1>
 
 **Verge Currency (XVG)** is an open-source blockchain and wallet ecosystem. Verge Core brings together native post-quantum payments, hybrid proof of stake, and encrypted messaging.
 
