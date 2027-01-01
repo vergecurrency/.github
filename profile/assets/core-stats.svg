@@ -33,7 +33,7 @@
     <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#c8ed9b" stroke-opacity=".48"/>
     <circle cx="24" cy="25" r="4" fill="#c8ed9b"/>
     <text class="label" x="39" y="32" fill="#c8ed9b" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="23">Watchers</text>
-    <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">247</text>
+    <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">246</text>
   </g>
   <g transform="translate(488 126)">
     <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#f5c979" stroke-opacity=".48"/>
