@@ -21,7 +21,7 @@
     <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#57e2e5" stroke-opacity=".48"/>
     <circle cx="24" cy="25" r="4" fill="#57e2e5"/>
     <text class="label" x="39" y="32" fill="#57e2e5" font-family="JetBrains Mono, ui-monospace, Consolas, monospace" font-size="23">Core stars</text>
-    <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">1,555</text>
+    <text class="value" x="18" y="77" fill="#edf1f5" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="45" font-weight="650">1,557</text>
   </g>
   <g transform="translate(488 16)">
     <rect class="metric-outline" x=".5" y=".5" width="455" height="93" rx="8" fill="url(#surface)" stroke="#ef95ce" stroke-opacity=".48"/>
